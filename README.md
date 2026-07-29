@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- ✎ &nbsp;I’m currently working on something cool :wink:
+- ✎ &nbsp;I’m currently working on something cool
 - ▶︎ &nbsp;I’m currently learning C, C++, ASM
 - 🗨️&nbsp;If you have any questions, you can ask them on my Telegram channel.
 
