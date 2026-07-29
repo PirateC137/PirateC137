@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
 
 - ✎ &nbsp;I’m currently working on something cool
 - ▶︎ &nbsp;I’m currently learning C, C++, ASM
