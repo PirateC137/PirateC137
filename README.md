@@ -2,7 +2,7 @@
 
 - ✎ &nbsp;I’m currently working on something cool
 - ▶︎ &nbsp;I’m currently learning C, C++, ASM
-- 🗨️&nbsp;If you have any questions, you can ask them on my Telegram
+-🗨️ &nbsp;If you have any questions, you can ask them on my Telegram
 
 <div align="center">
   <a href="https://t.me/BCE_PROPIL" target="_blank">
