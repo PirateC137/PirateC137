@@ -1,7 +1,7 @@
 ## Hi there <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
 
 - ✎ &nbsp;I’m currently working on something cool
-- ▶︎ &nbsp;I’m currently learning C, C++, ASM
+- ▶︎ &nbsp;I’m currently learning C++ and Rust
 - 🗨️ &nbsp;If you have any questions, you can ask them on my Telegram
 
 <div align="center">
